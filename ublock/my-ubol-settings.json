@@ -1,0 +1,47 @@
+{
+  "version": "2026.705.2152",
+  "filteringModes": {
+    "none": [],
+    "basic": [],
+    "optimal": [
+      "all-urls"
+    ],
+    "complete": [
+      "www.reddit.com"
+    ]
+  },
+  "customFilters": [
+    [
+      "www.nytimes.com",
+      [
+        "div.modal-system-container.start-modal-container"
+      ]
+    ],
+    [
+      "www.reddit.com",
+      [
+        "#left-sidebar-container",
+        "#pdp-credit-bar",
+        "#right-sidebar-container",
+        "header",
+        "shreddit-feed.nd\\:visible"
+      ]
+    ],
+    [
+      "www.youtube.com",
+      [
+        "#buttons.ytd-masthead",
+        "#content-wrapper.ytd-feed-nudge-renderer",
+        "#secondary.ytd-watch-flexy",
+        "#start.ytd-masthead",
+        "div.style-scope.tp-yt-app-drawer",
+        "grid-shelf-view-model",
+        "ytd-continuation-item-renderer[engagement-panel]",
+        "ytd-item-section-renderer.style-scope.ytd-comments",
+        "ytd-search-header-renderer[has-chip-bar]",
+        "ytd-shelf-renderer[thumbnail-style]",
+        "ytd-video-renderer.style-scope.ytd-item-section-renderer"
+      ]
+    ]
+  ]
+}
