@@ -1,0 +1,17 @@
+www.nytimes.com##div.modal-system-container.start-modal-container
+www.reddit.com###left-sidebar-container
+www.reddit.com###pdp-credit-bar
+www.reddit.com###right-sidebar-container
+www.reddit.com##header
+www.reddit.com##:matches-path(/^\/(\?|$)/) #main-content
+www.youtube.com###buttons.ytd-masthead
+www.youtube.com###content-wrapper.ytd-feed-nudge-renderer
+www.youtube.com###secondary.ytd-watch-flexy
+www.youtube.com###start.ytd-masthead
+www.youtube.com##div.style-scope.tp-yt-app-drawer
+www.youtube.com##grid-shelf-view-model
+www.youtube.com##ytd-continuation-item-renderer[engagement-panel]
+www.youtube.com##ytd-item-section-renderer.style-scope.ytd-comments
+www.youtube.com##ytd-search-header-renderer[has-chip-bar]
+www.youtube.com##ytd-shelf-renderer[thumbnail-style]
+www.youtube.com##ytd-video-renderer.style-scope.ytd-item-section-renderer
